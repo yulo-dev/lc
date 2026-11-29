@@ -3,7 +3,7 @@ class Solution:
         
 
         for i in range(len(strs[0])):
-            for j in range(len(strs)):
+            for j in range(1, len(strs)):
                 if i <= j and strs[0][i] != strs[j][i]:
                     return strs[0][:i]
 
