@@ -1,11 +1,13 @@
 class Solution:
     def findMaxAverage(self, nums: list[int], k: int) -> float:
         
-        window = sum(nums[0:k])
-        res = window 
+        left = 0
+        tot = sum(nums[:k])
+        res = tot
 
-        for i in range(k,len(nums)):
-            window += (nums[i] - nums[i-k])
-            res = max(res, window) 
+        for right in range(k,len(nums)):
+            tot += (nums[right] - nums[left])
+            res = max(res, tot)
+            left += 1
 
         return res / k
