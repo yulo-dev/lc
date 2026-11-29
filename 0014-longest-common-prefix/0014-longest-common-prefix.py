@@ -1,13 +1,10 @@
 class Solution:
     def longestCommonPrefix(self, strs: list[str]) -> str:
-
-        if len(strs) <= 1:
-            return ''.join(strs)
+        
 
         for i in range(len(strs[0])):
-            for j in range(1, len(strs)):
-
-                if i >= len(strs[j]) or strs[0][i] != strs[j][i]:
+            for j in range(len(strs)):
+                if i <= j and strs[0][i] != strs[j][i]:
                     return strs[0][:i]
 
         return strs[0]
