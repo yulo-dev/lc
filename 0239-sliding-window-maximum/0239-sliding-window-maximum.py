@@ -14,7 +14,8 @@ class Solution:
 
             while queue and nums[right] > queue[-1]:
                 queue.pop()
-                queue.append(nums[right])
+            
+            queue.append(nums[right])
 
             if right >= k-1:
                 res.append(queue[0])
