@@ -4,16 +4,14 @@
 #         self.val = val
 #         self.next = next
 class Solution:
-    def reverseList(self, head: Optional[ListNode]) -> Optional[ListNode]:
-        
+    def reverseList(self, head: ListNode | None) -> ListNode | None:
         prev = None
         curr = head
 
-        #For each node, I do four things: save the next node, reverse the pointer, move prev forward, move curr forward. After the loop, prev is the new head.
         while curr:
             nxt = curr.next
             curr.next = prev
-            prev = curr
+            prev = curr 
             curr = nxt
 
         return prev
