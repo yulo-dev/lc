@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/yulo-dev/lc/tree/master/0435-non-overlapping-intervals) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/yulo-dev/lc/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/yulo-dev/lc/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0496-next-greater-element-i](https://github.com/yulo-dev/lc/tree/master/0496-next-greater-element-i) |
 | [0502-ipo](https://github.com/yulo-dev/lc/tree/master/0502-ipo) |
 | [0523-continuous-subarray-sum](https://github.com/yulo-dev/lc/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/yulo-dev/lc/tree/master/0525-contiguous-array) |
@@ -337,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/yulo-dev/lc/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/yulo-dev/lc/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/yulo-dev/lc/tree/master/0451-sort-characters-by-frequency) |
+| [0496-next-greater-element-i](https://github.com/yulo-dev/lc/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/yulo-dev/lc/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/yulo-dev/lc/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/yulo-dev/lc/tree/master/0560-subarray-sum-equals-k) |
@@ -798,6 +800,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0341-flatten-nested-list-iterator](https://github.com/yulo-dev/lc/tree/master/0341-flatten-nested-list-iterator) |
 | [0394-decode-string](https://github.com/yulo-dev/lc/tree/master/0394-decode-string) |
 | [0445-add-two-numbers-ii](https://github.com/yulo-dev/lc/tree/master/0445-add-two-numbers-ii) |
+| [0496-next-greater-element-i](https://github.com/yulo-dev/lc/tree/master/0496-next-greater-element-i) |
 | [0654-maximum-binary-tree](https://github.com/yulo-dev/lc/tree/master/0654-maximum-binary-tree) |
 | [0682-baseball-game](https://github.com/yulo-dev/lc/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/yulo-dev/lc/tree/master/0739-daily-temperatures) |
@@ -811,6 +814,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/yulo-dev/lc/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/yulo-dev/lc/tree/master/0084-largest-rectangle-in-histogram) |
+| [0496-next-greater-element-i](https://github.com/yulo-dev/lc/tree/master/0496-next-greater-element-i) |
 | [0654-maximum-binary-tree](https://github.com/yulo-dev/lc/tree/master/0654-maximum-binary-tree) |
 | [0739-daily-temperatures](https://github.com/yulo-dev/lc/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/yulo-dev/lc/tree/master/0853-car-fleet) |
