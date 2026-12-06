@@ -13,18 +13,17 @@ class Solution:
                     visited.add((row, col))
                     self.bfs(grid, queue, visited)
                     island += 1
-        
+
         return island
 
     def bfs(self, grid, queue, visited):
-        DIRECTIONS = [(1,0), (-1,0), (0,1), (0,-1)]
+        DIRECTIONS = [(1,0), (0,1), (0,-1), (-1,0)]
 
         while queue:
             x, y = queue.popleft()
             for dir_x, dir_y in DIRECTIONS:
                 new_x = x + dir_x
                 new_y = y + dir_y
-
-                if 0 <= new_x < len(grid) and 0 <= new_y < len(grid[0]) and grid[new_x][new_y] == "1" and (new_x, new_y) not in visited:
+                if 0 <= new_x < len(grid) and 0 <= new_y < len(grid[0]) and (new_x, new_y) not in visited and grid[new_x][new_y] == "1":
                     queue.append([new_x, new_y])
                     visited.add((new_x, new_y))
