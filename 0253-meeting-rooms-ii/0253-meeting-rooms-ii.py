@@ -1,16 +1,19 @@
 class Solution:
     def minMeetingRooms(self, intervals: list[list[int]]) -> int:
-        
-        intervals.sort(key = lambda x: (x[0], x[1]))
-        room = len(intervals)
 
+        intervals.sort(key = lambda x: (x[0], x[1]))
+        res = 0
         import heapq
         heap = []
-        for start, end in intervals:
-            if heap and heap[0] <= start:
-                room -= 1
-                heapq.heappop(heap)
-                
-            heapq.heappush(heap, end)
 
-        return room
+        for i in range(len(intervals)):
+            if heap and heap[0] <= intervals[i][0]:
+                heapq.heappop(heap)
+                heapq.heappush(heap, intervals[i][1])
+            else:
+                heapq.heappush(heap, intervals[i][1])
+                res += 1
+
+        return res
+
+
