@@ -3,25 +3,25 @@ class Solution:
         
         graph = [[] for _ in range(numCourses)]
         in_degree = [0] * numCourses
-        
-        for course, prereq in prerequisites:
+
+        for prereq, course in prerequisites:
             graph[prereq].append(course)
             in_degree[course] += 1
 
         from collections import deque
-        queue = deque([])
+        queue = deque()
         for i in range(len(in_degree)):
             if in_degree[i] == 0:
                 queue.append(i)
 
-        cnt = 0
+        num_complete = 0
         while queue:
             course = queue.popleft()
-            cnt += 1
+            num_complete += 1
 
             for next_course in graph[course]:
                 in_degree[next_course] -= 1
                 if in_degree[next_course] == 0:
                     queue.append(next_course)
 
-        return cnt == numCourses
+        return num_complete == numCourses
