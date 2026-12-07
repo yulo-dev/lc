@@ -4,7 +4,7 @@ class Solution:
         graph = [[] for _ in range(numCourses)]
         in_degree = [0] * numCourses
 
-        for prereq, course in prerequisites:
+        for course, prereq in prerequisites:
             graph[prereq].append(course)
             in_degree[course] += 1
 
