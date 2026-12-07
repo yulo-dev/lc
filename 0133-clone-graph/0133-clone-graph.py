@@ -26,26 +26,7 @@ class Solution:
                     mapping[nei] = Node(nei.val)
                     queue.append(nei)
 
+                #connect the cloned current node to the cloned neighbor
                 mapping[curr].neighbors.append(mapping[nei])
         
         return mapping[node]
-
-
-
-        if not node:
-            return None
-
-        old_new = {}
-        old_new[node] = Node(node.val)
-        queue = deque([node])
-
-        while queue:
-            curr = queue.popleft()
-            for nei in curr.neighbors:
-                if nei not in old_new:
-                    old_new[nei] = Node(nei.val)
-                    queue.append(nei) #queue 裡放舊的 → 用來遍歷、讀取原本的結構
-
-                old_new[curr].neighbors.append(old_new[nei]) #dict 裡存新的 → 用來建立 clone 的連接
-
-        return old_new[node]
