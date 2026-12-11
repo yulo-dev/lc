@@ -9,7 +9,11 @@ class Solution:
 
         while i < len(s):
             if s[i] == "(":
-                j = s.find(")", i+1)
+                j = i + 1
+
+                while j < len(s) and s[j] != ")":
+                    j += 1
+
                 key = s[i+1:j]
                 res.append(mapping.get(key, "?"))
                 i = j+1
