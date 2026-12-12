@@ -7,8 +7,8 @@ class StockSpanner:
 
         cnt = 1
         while self.stack and self.stack[-1][0] <= price:
-            prev = self.stack.pop()
-            cnt += prev[1]
+            prev_price, prev_days = self.stack.pop()
+            cnt += prev_days
 
         self.stack.append([price, cnt])
 
