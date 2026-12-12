@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/yulo-dev/lc/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/yulo-dev/lc/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/yulo-dev/lc/tree/master/0621-task-scheduler) |
+| [0622-design-circular-queue](https://github.com/yulo-dev/lc/tree/master/0622-design-circular-queue) |
 | [0643-maximum-average-subarray-i](https://github.com/yulo-dev/lc/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/yulo-dev/lc/tree/master/0645-set-mismatch) |
 | [0654-maximum-binary-tree](https://github.com/yulo-dev/lc/tree/master/0654-maximum-binary-tree) |
@@ -472,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/yulo-dev/lc/tree/master/0234-palindrome-linked-list) |
 | [0355-design-twitter](https://github.com/yulo-dev/lc/tree/master/0355-design-twitter) |
 | [0445-add-two-numbers-ii](https://github.com/yulo-dev/lc/tree/master/0445-add-two-numbers-ii) |
+| [0622-design-circular-queue](https://github.com/yulo-dev/lc/tree/master/0622-design-circular-queue) |
 | [0876-middle-of-the-linked-list](https://github.com/yulo-dev/lc/tree/master/0876-middle-of-the-linked-list) |
 ## Tree
 |  |
@@ -852,6 +854,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0341-flatten-nested-list-iterator](https://github.com/yulo-dev/lc/tree/master/0341-flatten-nested-list-iterator) |
 | [0362-design-hit-counter](https://github.com/yulo-dev/lc/tree/master/0362-design-hit-counter) |
 | [0387-first-unique-character-in-a-string](https://github.com/yulo-dev/lc/tree/master/0387-first-unique-character-in-a-string) |
+| [0622-design-circular-queue](https://github.com/yulo-dev/lc/tree/master/0622-design-circular-queue) |
 | [0918-maximum-sum-circular-subarray](https://github.com/yulo-dev/lc/tree/master/0918-maximum-sum-circular-subarray) |
 | [0933-number-of-recent-calls](https://github.com/yulo-dev/lc/tree/master/0933-number-of-recent-calls) |
 | [2073-time-needed-to-buy-tickets](https://github.com/yulo-dev/lc/tree/master/2073-time-needed-to-buy-tickets) |
@@ -1044,6 +1047,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0359-logger-rate-limiter](https://github.com/yulo-dev/lc/tree/master/0359-logger-rate-limiter) |
 | [0362-design-hit-counter](https://github.com/yulo-dev/lc/tree/master/0362-design-hit-counter) |
 | [0380-insert-delete-getrandom-o1](https://github.com/yulo-dev/lc/tree/master/0380-insert-delete-getrandom-o1) |
+| [0622-design-circular-queue](https://github.com/yulo-dev/lc/tree/master/0622-design-circular-queue) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/yulo-dev/lc/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0729-my-calendar-i](https://github.com/yulo-dev/lc/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/yulo-dev/lc/tree/master/0731-my-calendar-ii) |
