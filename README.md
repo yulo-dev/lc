@@ -827,6 +827,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/yulo-dev/lc/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/yulo-dev/lc/tree/master/0853-car-fleet) |
 | [0895-maximum-frequency-stack](https://github.com/yulo-dev/lc/tree/master/0895-maximum-frequency-stack) |
+| [0901-online-stock-span](https://github.com/yulo-dev/lc/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/yulo-dev/lc/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/yulo-dev/lc/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/yulo-dev/lc/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -841,6 +842,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0654-maximum-binary-tree](https://github.com/yulo-dev/lc/tree/master/0654-maximum-binary-tree) |
 | [0739-daily-temperatures](https://github.com/yulo-dev/lc/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/yulo-dev/lc/tree/master/0853-car-fleet) |
+| [0901-online-stock-span](https://github.com/yulo-dev/lc/tree/master/0901-online-stock-span) |
 ## Queue
 |  |
 | ------- |
@@ -1046,6 +1048,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0729-my-calendar-i](https://github.com/yulo-dev/lc/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/yulo-dev/lc/tree/master/0731-my-calendar-ii) |
 | [0895-maximum-frequency-stack](https://github.com/yulo-dev/lc/tree/master/0895-maximum-frequency-stack) |
+| [0901-online-stock-span](https://github.com/yulo-dev/lc/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/yulo-dev/lc/tree/master/0933-number-of-recent-calls) |
 | [0981-time-based-key-value-store](https://github.com/yulo-dev/lc/tree/master/0981-time-based-key-value-store) |
 | [1396-design-underground-system](https://github.com/yulo-dev/lc/tree/master/1396-design-underground-system) |
@@ -1143,6 +1146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0359-logger-rate-limiter](https://github.com/yulo-dev/lc/tree/master/0359-logger-rate-limiter) |
 | [0362-design-hit-counter](https://github.com/yulo-dev/lc/tree/master/0362-design-hit-counter) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/yulo-dev/lc/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0901-online-stock-span](https://github.com/yulo-dev/lc/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/yulo-dev/lc/tree/master/0933-number-of-recent-calls) |
 ## Geometry
 |  |
